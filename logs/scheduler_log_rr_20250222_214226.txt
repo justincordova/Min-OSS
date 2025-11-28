@@ -1,0 +1,22 @@
+Received process info: PID=1, Burst Time=1s
+Process 1 started with remaining time: 1s
+Process 1 completed in burst time: 1s
+Received process info: PID=2, Burst Time=4s
+Process 2 started with remaining time: 4s
+Process 2 exceeded time quantum (2s) and will be requeued with remaining time: 2s
+Process 2 started with remaining time: 2s
+Process 2 completed in burst time: 4s
+Received process info: PID=3, Burst Time=3s
+Process 3 started with remaining time: 3s
+Process 3 exceeded time quantum (2s) and will be requeued with remaining time: 1s
+Process 3 started with remaining time: 1s
+Process 3 completed in burst time: 3s
+Received process info: PID=4, Burst Time=5s
+Process 4 started with remaining time: 5s
+Process 4 exceeded time quantum (2s) and will be requeued with remaining time: 3s
+Process 4 started with remaining time: 3s
+Process 4 exceeded time quantum (2s) and will be requeued with remaining time: 1s
+Process 4 started with remaining time: 1s
+Process 4 completed in burst time: 5s
+Simulator has stopped sending processes
+All processes have been handled

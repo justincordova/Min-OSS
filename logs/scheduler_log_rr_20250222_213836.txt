@@ -1,0 +1,80 @@
+Received process info: PID=1, Burst Time=5s
+Process 1 started with remaining time: 5s
+Process 1 exceeded time quantum (2s) and will be requeued with remaining time: 3s
+Process 1 started with remaining time: 3s
+Process 1 exceeded time quantum (2s) and will be requeued with remaining time: 1s
+Received process info: PID=2, Burst Time=3s
+Process 1 started with remaining time: 1s
+Process 1 completed in burst time: 5s
+Received process info: PID=3, Burst Time=1s
+Process 2 started with remaining time: 3s
+Process 2 exceeded time quantum (2s) and will be requeued with remaining time: 1s
+Process 3 started with remaining time: 1s
+Process 3 completed in burst time: 1s
+Received process info: PID=4, Burst Time=3s
+Process 2 started with remaining time: 1s
+Process 2 completed in burst time: 3s
+Process 4 started with remaining time: 3s
+Process 4 exceeded time quantum (2s) and will be requeued with remaining time: 1s
+Process 4 started with remaining time: 1s
+Process 4 completed in burst time: 3s
+Received process info: PID=5, Burst Time=5s
+Process 5 started with remaining time: 5s
+Process 5 exceeded time quantum (2s) and will be requeued with remaining time: 3s
+Received process info: PID=6, Burst Time=1s
+Process 5 started with remaining time: 3s
+Process 5 exceeded time quantum (2s) and will be requeued with remaining time: 1s
+Process 6 started with remaining time: 1s
+Process 6 completed in burst time: 1s
+Process 5 started with remaining time: 1s
+Process 5 completed in burst time: 5s
+Received process info: PID=7, Burst Time=1s
+Process 7 started with remaining time: 1s
+Process 7 completed in burst time: 1s
+Received process info: PID=8, Burst Time=2s
+Process 8 started with remaining time: 2s
+Process 8 completed in burst time: 2s
+Received process info: PID=9, Burst Time=1s
+Process 9 started with remaining time: 1s
+Process 9 completed in burst time: 1s
+Received process info: PID=10, Burst Time=7s
+Process 10 started with remaining time: 7s
+Process 10 exceeded time quantum (2s) and will be requeued with remaining time: 5s
+Received process info: PID=11, Burst Time=4s
+Process 10 started with remaining time: 5s
+Process 10 exceeded time quantum (2s) and will be requeued with remaining time: 3s
+Received process info: PID=12, Burst Time=1s
+Process 11 started with remaining time: 4s
+Process 11 exceeded time quantum (2s) and will be requeued with remaining time: 2s
+Received process info: PID=13, Burst Time=1s
+Process 10 started with remaining time: 3s
+Process 10 exceeded time quantum (2s) and will be requeued with remaining time: 1s
+Process 12 started with remaining time: 1s
+Process 12 completed in burst time: 1s
+Process 11 started with remaining time: 2s
+Process 11 completed in burst time: 4s
+Received process info: PID=14, Burst Time=1s
+Process 13 started with remaining time: 1s
+Process 13 completed in burst time: 1s
+Received process info: PID=15, Burst Time=1s
+Process 10 started with remaining time: 1s
+Process 10 completed in burst time: 7s
+Received process info: PID=16, Burst Time=1s
+Process 14 started with remaining time: 1s
+Process 14 completed in burst time: 1s
+Process 15 started with remaining time: 1s
+Process 15 completed in burst time: 1s
+Process 16 started with remaining time: 1s
+Process 16 completed in burst time: 1s
+Received process info: PID=17, Burst Time=1s
+Process 17 started with remaining time: 1s
+Process 17 completed in burst time: 1s
+Received process info: PID=18, Burst Time=5s
+Process 18 started with remaining time: 5s
+Process 18 exceeded time quantum (2s) and will be requeued with remaining time: 3s
+Process 18 started with remaining time: 3s
+Process 18 exceeded time quantum (2s) and will be requeued with remaining time: 1s
+Process 18 started with remaining time: 1s
+Process 18 completed in burst time: 5s
+Simulator has stopped sending processes
+All processes have been handled
